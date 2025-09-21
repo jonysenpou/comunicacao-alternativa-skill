@@ -1,0 +1,181 @@
+{
+    "type": "APL",
+    "version": "1.4",
+    "extensions": [
+        {
+          "name": "Back",
+          "uri": "aplext:backstack:10"
+        }
+      ],
+    "theme": "dark",
+    "import": [
+        {
+            "name": "alexa-layouts",
+            "version": "1.2.0"
+        }
+    ],
+    "mainTemplate": {
+        "parameters": [
+            "gridListData"
+        ],
+        "items": [
+            {
+                "type": "Container",
+                "width": "100%",
+                "height": "100%",
+                "item": [                    
+                    {
+                        "type": "AlexaGridList",
+                        "customLayoutName": "MyListItem",
+                        "listItems": "${gridListData.listItemsToShow}",
+                        "imageShowProgressBar": true,
+                        "headerBackButton": false,
+                        
+                        "headerBackButtonAccessibilityLabel": "voltar",
+                        "headerBackButtonCommand" : {
+                            "type": "SendEvent",
+                            "arguments": [
+                                "goBack"
+                            ],
+                            "components": [
+                                "txtSpeak"
+                            ]
+                          }
+                    },                    
+                    {
+                        "type": "Text",
+                        "id": "txtSpeak",
+                        "width": "90%",
+                        "height": "45dp",
+                        "position": "absolute",
+                        "left": "5",
+                        "top": "7",
+                        "paddingTop": "20",
+                        "paddingLeft": "80",
+                        "text": "...",
+                        "fontSize": "19dp"
+                    },
+                    {
+                        "type": "TouchWrapper",
+                        "id": "btnBack",
+                        "position": "absolute",
+                        "left": "4",
+                        "top": "5",
+                        "item": {
+                            "type": "Image",
+                            "width": "50dp",
+                            "height": "45dp",
+                            "source": "https://raw.githubusercontent.com/jonysenpou/caaskill/master/arrow-left.png"
+                        },
+                        "onPress": [
+                            {
+                                "type": "SendEvent",
+                                "token": "speaktoken",
+                                "componentId": "btnBack",
+                                "arguments": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": "TouchWrapper",
+                        "id": "btnClear",
+                        "position": "absolute",
+                        "right": "80",
+                        "top": "5",
+                        "item": {
+                            "type": "Image",
+                            "width": "50dp",
+                            "height": "45dp",
+                            "source": "https://raw.githubusercontent.com/jonysenpou/caaskill/master/restart.png"
+                        },
+                        "onPress": [
+                            {
+                                "type": "SendEvent",
+                                "token": "speaktoken",
+                                "componentId": "btnClear",
+                                "arguments": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": "TouchWrapper",
+                        "id": "btnPlay",
+                        "position": "absolute",
+                        "right": "10",
+                        "top": "5",
+                        "item": {
+                            "type": "Image",
+                            "width": "50dp",
+                            "height": "45dp",
+                            "source": "https://raw.githubusercontent.com/jonysenpou/caaskill/master/play.png"
+                        },
+                        "onPress": [
+                            {
+                                "type": "SendEvent",
+                                "token": "speaktoken",
+                                "componentId": "btnPlay",
+                                "arguments": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "layouts": {
+        "MyListItem": {
+            "items": [
+                {
+                    "type": "Container",
+                    "maxWidth": "100",
+                    "maxHeight": "100",
+                    "direction": "column",
+                    "wrap": "noWrap",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "items": [
+                        {
+                            "type": "TouchWrapper",
+                            "id": "imagePlay",
+                            "item": {
+                                "type": "Frame",
+                                "width": "80",
+                                "height": "80",
+                                "backgroundColor": "#C1C1C1",
+                                "borderRadius": "10",
+                                "item": {
+                                    "type": "Image",
+                                    "width": "100%",
+                                    "height": "100%",
+                                    "paddingLeft": "5",
+                                    "paddingTop": "5",
+                                    "paddingRight": "5",
+                                    "paddingBottom": "5",
+                                    "scale": "best-fill",
+                                    "borderRadius": "5",
+                                    "source": "https://raw.githubusercontent.com/jonysenpou/caaskill/master/${data.imageUrl}"
+                                }
+                            },
+                            "onPress": [
+                                {
+                                    "type": "SendEvent",
+                                    "token": "speaktoken",
+                                    "componentId": "txtSpeak",
+                                    "arguments": [
+                                        "${data.speakText}"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Text",
+                            "height": "13",
+                            "fontSize": "15",
+                            "text": "${data.speakText}"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,123 @@
+{
+    "document": {
+      "type": "APL",
+      "version": "1.4",
+      "settings": {},
+      "theme": "dark",
+      "import": [
+        {
+          "name": "alexa-layouts",
+          "version": "1.2.0"
+        }
+      ],
+      "resources": [],
+      "styles": {},
+      "onMount": [],
+      "graphics": {},
+      "commands": {},
+      "layouts": {},
+      "mainTemplate": {
+        "parameters": [
+          "payload"
+        ],
+        "items": [
+          {
+            "type": "Container",
+            "height": "100%",
+            "width": "100%",
+            "alignItems": "center",
+            "justifyContent": "center",
+            "items": [
+              {
+                "type": "AlexaButton",
+                "alignSelf": "center",
+                "buttonText": "Play the SSML to Speech!",
+                "speech": "${payload.helloData.properties.ssmlHelloSpeech}",
+                "primaryAction": [
+                  {
+                    "type": "SpeakItem"
+                  }
+                ],
+                "spacing": "@spacingLarge"
+              },
+              {
+                "type": "AlexaButton",
+                "alignSelf": "center",
+                "buttonText": "Play the APLA to Speech!",
+                "speech": "${payload.helloData.properties.aplaHelloSpeech.url}",
+                "primaryAction": {
+                  "type": "SpeakItem"
+                },
+                "spacing": "@spacingLarge"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "datasources": {
+      "helloData": {
+        "properties": {
+          "testSSMLSpeech": "<speak>This is normal SSML speech using the original transformer.</speak>",
+          "user": {
+            "name": ""
+          }
+        },
+        "transformers": [
+          {
+            "inputPath": "testSSMLSpeech",
+            "outputName": "ssmlHelloSpeech",
+            "transformer": "ssmlToSpeech"
+          },
+          {
+            "template": "helloApla",
+            "outputName": "aplaHelloSpeech",
+            "transformer": "aplAudioToSpeech"
+          }
+        ]
+      }
+    },
+    "sources": {
+      "helloApla": {
+        "version": "0.8",
+        "type": "APLA",
+        "mainTemplate": {
+          "parameters": [
+            "payload"
+          ],
+          "item": {
+            "type": "Mixer",
+            "items": [
+              {
+                "type": "Selector",
+                "items": [
+                  {
+                    "type": "Speech",
+                    "when": "${payload.helloData.properties.user.name == ''}",
+                    "content": "Hello! I don't know your name, but welcome to A.P.L.A anyway!"
+                  },
+                  {
+                    "type": "Speech",
+                    "content": "Hi ${payload.helloData.properties.user.name}! Welcome to A.P.L.A!"
+                  }
+                ]
+              },
+              {
+                "type": "Sequencer",
+                "items": [
+                  {
+                    "type": "Audio",
+                    "source": "soundbank://soundlibrary/scifi/amzn_sfx_scifi_radar_low_01"
+                  },
+                  {
+                    "type": "Audio",
+                    "source": "soundbank://soundlibrary/scifi/amzn_sfx_scifi_radar_low_01"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  }

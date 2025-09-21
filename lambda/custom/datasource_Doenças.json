@@ -1,0 +1,82 @@
+{
+    "gridListData": {
+        "category" : "Doenças",
+        "listItemsToShow" : [
+            {
+                "speakText": "adoecer",
+                "imageUrl": "doente.png"
+            },
+            {
+                "speakText": "alergias",
+                "imageUrl": "alergia.png"
+            },
+            {
+                "speakText": "sangue",
+                "imageUrl": "sangue.png"
+            },
+            {
+                "speakText": "aparelho dental",
+                "imageUrl": "aparelho dental.png"
+            },
+            {
+                "speakText": "galo",
+                "imageUrl": "galo na cabeça.png"
+            },
+            {
+                "speakText": "queimadura",
+                "imageUrl": "queimadura.png"
+            },
+            {
+                "speakText": "frio",
+                "imageUrl": "frio.png"
+            },
+            {
+                "speakText": "coçeira",
+                "imageUrl": "coçar.png"
+            },
+            {
+                "speakText": "dor de estômago",
+                "imageUrl": "dor de estômago.png"
+            },
+            {
+                "speakText": "febre",
+                "imageUrl": "febre.png"
+            },
+            {
+                "speakText": "ferida",
+                "imageUrl": "ferida.png"
+            },
+            {
+                "speakText": "dor",
+                "imageUrl": "dor.png"
+            },
+            {
+                "speakText": "dor de dente",
+                "imageUrl": "dor de dente.png"
+            },
+            {
+                "speakText": "pescoço",
+                "imageUrl": "pescoço_1.png"
+            },
+            {
+                "speakText": "diarréia",
+                "imageUrl": "diarréia_1.png"
+            },
+            {
+                "speakText": "caloroso",
+                "imageUrl": "caloroso.png"
+            },
+            {
+                "speakText": "resfriado",
+                "imageUrl": "resfriado.png"
+            },
+            {
+                "speakText": "tosse",
+                "imageUrl": "tosse.png"
+            }
+        ]
+        }
+}
+
+
+        

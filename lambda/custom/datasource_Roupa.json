@@ -1,0 +1,78 @@
+{
+    "gridListData": {
+        "category" : "Roupas",
+        "listItemsToShow" : [
+            {
+                "speakText": "vestir",
+                "imageUrl": "colocar o casaco.png"
+            },
+            {
+                "speakText": "bota",
+                "imageUrl": "bota_5.png"
+            },
+            {
+                "speakText": "sapatilha",
+                "imageUrl": "sapato de esporte.png"
+            },
+            {
+                "speakText": "vestido",
+                "imageUrl": "vestido_10.png"
+            },
+            {
+                "speakText": "camisola",
+                "imageUrl": "camisola.png"
+            },
+            {
+                "speakText": "collant",
+                "imageUrl": "collant.png"
+            },
+            {
+                "speakText": "pijama",
+                "imageUrl": "pijama.png"
+            },
+            {
+                "speakText": "sandália",
+                "imageUrl": "sandália.png"
+            },
+            {
+                "speakText": "meias",
+                "imageUrl": "meias.png"
+            },
+            {
+                "speakText": "casaco",
+                "imageUrl": "casaco_1.png"
+            },
+            {
+                "speakText": "cueca",
+                "imageUrl": "cueca.png"
+            },
+            {
+                "speakText": "saia",
+                "imageUrl": "saia.png"
+            },
+            {
+                "speakText": "camiseta",
+                "imageUrl": "camiseta.png"
+            },
+            {
+                "speakText": "capa de chuva",
+                "imageUrl": "capa de chuva.png"
+            },
+            {
+                "speakText": "calça",
+                "imageUrl": "calça_2.png"
+            },
+            {
+                "speakText": "jeans",
+                "imageUrl": "calça.png"
+            },
+            {
+                "speakText": "suéter",
+                "imageUrl": "camisão.png"
+            }
+        ]
+        }
+}
+
+
+        

@@ -1,0 +1,46 @@
+{
+    "gridListData": {
+        "listItemsToShow": [
+            {
+                "category": "GERAL",
+                "imageUrl": "eu.png"
+            },
+            {
+                "category": "Comida",
+                "imageUrl": "comida.png"
+            },
+            {
+                "category": "Bebida",
+                "imageUrl": "bebida.png"
+            },
+            {
+                "category": "Roupa",
+                "imageUrl": "roupa.png"
+            },
+            {
+                "category": "Sentimentos",
+                "imageUrl": "sentimentos.png"
+            },
+            {
+                "category": "Brinquedos",
+                "imageUrl": "brincar.png"
+            },
+            {
+                "category": "Alfabeto",
+                "imageUrl": "alfabeto.png"
+            },
+            {
+                "category": "Numeros",
+                "imageUrl": "números.png"
+            },
+            {
+                "category": "Cores",
+                "imageUrl": "cores.png"
+            },
+            {
+                "category": "Formas",
+                "imageUrl": "formas.png"
+            }
+        ]
+    }
+}

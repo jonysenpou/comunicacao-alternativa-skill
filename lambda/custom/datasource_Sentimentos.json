@@ -1,0 +1,62 @@
+{
+    "gridListData": {
+        "category" : "Sentimentos",
+        "listItemsToShow" : [
+            {
+                "speakText": "enjoado",
+                "imageUrl": "enjoar.png"
+            },
+            {
+                "speakText": "medo",
+                "imageUrl": "medroso.png"
+            },
+            {
+                "speakText": "engraçado",
+                "imageUrl": "engraçado.png"
+            },
+            {
+                "speakText": "chateado",
+                "imageUrl": "aborrecer_3.png"
+            },
+            {
+                "speakText": "mal",
+                "imageUrl": "mal_1.png"
+            },
+            {
+                "speakText": "aborrecido",
+                "imageUrl": "aborrecido.png"
+            },
+            {
+                "speakText": "contente",
+                "imageUrl": "feliz_3.png"
+            },
+            {
+                "speakText": "nervoso",
+                "imageUrl": "nervoso.png"
+            },
+            {
+                "speakText": "rir",
+                "imageUrl": "rir_2.png"
+            },
+            {
+                "speakText": "triste",
+                "imageUrl": "triste_1.png"
+            },
+            {
+                "speakText": "bom",
+                "imageUrl": "bom _1.png"
+            },
+            {
+                "speakText": "assustar",
+                "imageUrl": "assustar.png"
+            },
+            {
+                "speakText": "querer",
+                "imageUrl": "querer_4.png"
+            }
+        ]
+        }
+}
+
+
+        

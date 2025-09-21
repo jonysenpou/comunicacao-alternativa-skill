@@ -1,0 +1,62 @@
+{
+    "gridListData": {
+        "category" : "Geral",
+        "listItemsToShow" : [
+            {
+                "speakText": "Eu",
+                "imageUrl": "eu.png"
+            },
+            {
+                "speakText": "não sei",
+                "imageUrl": "eu%20não%20sei.png"
+            },
+            {
+                "speakText": "preciso de ajuda",
+                "imageUrl": "necessito%20ajuda.png"
+            },
+            {
+                "speakText": "Sim!",
+                "imageUrl": "sim.png"
+            },
+            {
+                "speakText": "não",
+                "imageUrl": "nao.png"
+            },
+            {
+                "speakText": "estou bem!",
+                "imageUrl": "estou%20bem.png"
+            },
+            {
+                "speakText": "ok",
+                "imageUrl": "ok.png"
+            },
+            {
+                "speakText": "não quero",
+                "imageUrl": "nao%20quero.png"
+            },
+            {
+                "speakText": "ver",
+                "imageUrl": "olhar_4.png"
+            },
+            {
+                "speakText": "procurar",
+                "imageUrl": "buscar_4.png"
+            },
+            {
+                "speakText": "eu quero",
+                "imageUrl": "eu%20quero.png"
+            },
+            {
+                "speakText": "obrigado",
+                "imageUrl": "obrigado.png"
+            },
+            {
+                "speakText": "ouvir",
+                "imageUrl": "escutar.png"
+            }
+        ]
+        }
+}
+
+
+        

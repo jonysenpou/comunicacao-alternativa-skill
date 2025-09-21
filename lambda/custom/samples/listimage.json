@@ -1,0 +1,77 @@
+{
+    "type": "APL",
+    "version": "1.0",
+    "theme": "dark",
+    "import": [
+      {
+        "name": "alexa-viewport-profiles",
+        "version": "1.0.0"
+      }
+    ],
+    "resources": [],
+    "styles": {},
+    "layouts": {},
+        "mainTemplate": {
+            "parameters": [
+                "payload"
+            ],
+            "item": {
+                "type": "Frame",
+                "width": "100vw",
+                "height": "100vh",
+                "backgroundColor": "#58ACFA",
+                "items" : [ 
+                            {
+                                "type": "EditText",
+                                "text": "AQUI EH TESTE",
+                                "color": "",      
+                                "disabled": true, 
+                                "focused": false, 
+                                "height": 120,    
+                                "id": "txtValue",
+                                "width": "150"
+                            },
+
+                            {
+                                "type": "Sequence",
+                                "data": "${payload.sequenceTemplateData.listdata}",
+                                "scrollDirection": "horizontal",
+                                "numbered": true,
+                                "grow": 1,
+                                "shrink": 1,
+                                "item": {
+                                "type": "TouchWrapper",
+                                "onPress": {
+                                    "type": "SendEvent",
+                                    "arguments": [
+                                    "ItemSelected",
+                                    "${data.ordinal}",
+                                    "${data.item}"
+                                    ]
+                                },
+                                "item": {
+                                    "type": "Container",
+                                    "direction": "row",
+                                    "spacing": 0,
+                                    "height": 120,
+                                    "alignItems": "center",
+                                    "items": [{
+                                        "type": "Text",
+                                        "number": "${data.ordinal}"
+                                    },
+                                    {
+                                        "type": "Text",
+                                        "text": "${data.item}",
+                                        "style": "textStylePrimary2",
+                                        "grow": 1,
+                                        "shrink": 1,
+                                        "spacing": 24
+                                    }
+                                    ]
+                                }
+                                }
+                            }
+                        ]
+                    }
+                }
+}

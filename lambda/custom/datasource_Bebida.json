@@ -1,0 +1,46 @@
+{
+    "gridListData": {
+        "category" : "Bebidas",
+        "listItemsToShow" : [
+            {
+                "speakText": "beber",
+                "imageUrl": "beber.png"
+            },
+            {
+                "speakText": "suco de maça",
+                "imageUrl": "suco de maça.png"
+            },
+            {
+                "speakText": "café",
+                "imageUrl": "café.png"
+            },
+            {
+                "speakText": "suco",
+                "imageUrl": "suco.png"
+            },
+            {
+                "speakText": "limonada",
+                "imageUrl": "limonada.png"
+            },
+            {
+                "speakText": "leite",
+                "imageUrl": "leite.png"
+            },
+            {
+                "speakText": "coca-cola",
+                "imageUrl": "coca cola.png"
+            },
+            {
+                "speakText": "água",
+                "imageUrl": "água.png"
+            },
+            {
+                "speakText": "chocolate quente",
+                "imageUrl": "chocolate.png"
+            }
+        ]
+        }
+}
+
+
+        

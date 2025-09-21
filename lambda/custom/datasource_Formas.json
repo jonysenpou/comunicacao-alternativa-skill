@@ -1,0 +1,70 @@
+{
+    "gridListData": {
+        "category" : "Formas",
+        "listItemsToShow" : [
+            {
+                "speakText": "círculo",
+                "imageUrl": "círculo.png"
+            },
+            {
+                "speakText": "quadrado",
+                "imageUrl": "quadrado.png"
+            },
+            {
+                "speakText": "linha",
+                "imageUrl": "linha.png"
+            },
+            {
+                "speakText": "retângulo",
+                "imageUrl": "retângulo.png"
+            },
+            {
+                "speakText": "losango",
+                "imageUrl": "losango.png"
+            },
+            {
+                "speakText": "triângulo",
+                "imageUrl": "triângulo_1.png"
+            },
+            {
+                "speakText": "hexágono",
+                "imageUrl": "hexágono.png"
+            },
+            {
+                "speakText": "estrela",
+                "imageUrl": "estrela_2.png"
+            },
+            {
+                "speakText": "coração",
+                "imageUrl": "coração_1.png"
+            },
+            {
+                "speakText": "pirâmide",
+                "imageUrl": "pirâmide_2.png"
+            },
+            {
+                "speakText": "cilindro",
+                "imageUrl": "cilindro.png"
+            },
+            {
+                "speakText": "cone",
+                "imageUrl": "cone_3.png"
+            },
+            {
+                "speakText": "esfera",
+                "imageUrl": "esfera.png"
+            },
+            {
+                "speakText": "prisma",
+                "imageUrl": "prisma.png"
+            },
+            {
+                "speakText": "cubo",
+                "imageUrl": "cubo_2.png"
+            }
+        ]
+        }
+}
+
+
+        
