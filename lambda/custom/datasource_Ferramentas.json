@@ -1,0 +1,62 @@
+{
+    "gridListData": {
+        "category" : "Ferramentas",
+        "listItemsToShow" : [
+            {
+                "speakText": "utilizar",
+                "imageUrl": "utilizar.png"
+            },
+            {
+                "speakText": "tabuleiro de comunicação",
+                "imageUrl": "utilizar o tabuleiro de comunicação.png"
+            },
+            {
+                "speakText": "óculos",
+                "imageUrl": "óculos_1.png"
+            },
+            {
+                "speakText": "fones",
+                "imageUrl": "fone de ouvido_3.png"
+            },
+            {
+                "speakText": "pda",
+                "imageUrl": "pda.png"
+            },
+            {
+                "speakText": "computador",
+                "imageUrl": "computador_2.png"
+            },
+            {
+                "speakText": "rádio",
+                "imageUrl": "CD players.png"
+            },
+            {
+                "speakText": "tablet",
+                "imageUrl": "tablet.png"
+            },
+            {
+                "speakText": "cadeira de rodas",
+                "imageUrl": "cadeira de rodas_3.png"
+            },
+            {
+                "speakText": "livro",
+                "imageUrl": "livro.png"
+            },
+            {
+                "speakText": "celular",
+                "imageUrl": "celular.png"
+            },
+            {
+                "speakText": "ajudas",
+                "imageUrl": "ajudas_3.png"
+            },
+            {
+                "speakText": "aparelho auditivo",
+                "imageUrl": "aparelho auditivo_1.png"
+            }
+        ]
+        }
+}
+
+
+        

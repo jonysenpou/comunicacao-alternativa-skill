@@ -1,0 +1,42 @@
+{
+    "gridListData": {
+        "category" : "Brinquedos",
+        "listItemsToShow" : [
+            {
+                "speakText": "brincar",
+                "imageUrl": "brincar.png"
+            },
+            {
+                "speakText": "lego",
+                "imageUrl": "blocos lego.png"
+            },
+            {
+                "speakText": "bola",
+                "imageUrl": "bola_1.png"
+            },
+            {
+                "speakText": "lápis de cor",
+                "imageUrl": "lápis de cor.png"
+            },
+            {
+                "speakText": "balanço",
+                "imageUrl": "balanço_1.png"
+            },
+            {
+                "speakText": "carrinho",
+                "imageUrl": "carro de brinquedo.png"
+            },
+            {
+                "speakText": "boneca",
+                "imageUrl": "boneca_1.png"
+            },
+            {
+                "speakText": "brinquedos",
+                "imageUrl": "brinquedos_1.png"
+            }
+        ]
+        }
+}
+
+
+        

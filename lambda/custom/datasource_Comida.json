@@ -1,0 +1,110 @@
+{
+    "gridListData": {
+        "category" : "Comida",
+        "listItemsToShow" : [
+            {
+                "speakText": "comer",
+                "imageUrl": "comer.png"
+            },
+            {
+                "speakText": "presunto",
+                "imageUrl": "presunto.png"
+            },
+            {
+                "speakText": "maçã",
+                "imageUrl": "maçã.png"
+            },
+            {
+                "speakText": "banana",
+                "imageUrl": "banana.png"
+            },
+            {
+                "speakText": "uvas",
+                "imageUrl": "uvas.png"
+            },
+            {
+                "speakText": "pãozinho",
+                "imageUrl": "pãozinho.png"
+            },
+            {
+                "speakText": "pão",
+                "imageUrl": "pão_1.png"
+            },
+            {
+                "speakText": "manteiga",
+                "imageUrl": "manteiga.png"
+            },
+            {
+                "speakText": "pastel",
+                "imageUrl": "pastel_1.png"
+            },
+            {
+                "speakText": "queijo",
+                "imageUrl": "queijo_3.png"
+            },
+            {
+                "speakText": "bolachas de chocolate",
+                "imageUrl": "bolachas de chocolate.png"
+            },
+            {
+                "speakText": "chocolate",
+                "imageUrl": "chocolate .png"
+            },
+            {
+                "speakText": "pepino",
+                "imageUrl": "pepino.png"
+            },
+            {
+                "speakText": "pequeno almoço",
+                "imageUrl": "comida_1.png"
+            },
+            {
+                "speakText": "comida",
+                "imageUrl": "comida.png"
+            },
+            {
+                "speakText": "jantar",
+                "imageUrl": "jantar_1.png"
+            },
+            {
+                "speakText": "gelado",
+                "imageUrl": "sorvete.png"
+            },
+            {
+                "speakText": "espaguete",
+                "imageUrl": "espaguetes.png"
+            },
+            {
+                "speakText": "pizza",
+                "imageUrl": "pizza.png"
+            },
+            {
+                "speakText": "hambúrguer",
+                "imageUrl": "hambúrguer.png"
+            },
+            {
+                "speakText": "sopa",
+                "imageUrl": "sopa_4.png"
+            },
+            {
+                "speakText": "caramelo",
+                "imageUrl": "caramelo_2.png"
+            },
+            {
+                "speakText": "salada",
+                "imageUrl": "salada.png"
+            },
+            {
+                "speakText": "pão de forma",
+                "imageUrl": "pão_2.png"
+            },
+            {
+                "speakText": "iogurte",
+                "imageUrl": "iogurte.png"
+            }
+        ]
+        }
+}
+
+
+        

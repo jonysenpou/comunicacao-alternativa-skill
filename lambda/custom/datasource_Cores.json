@@ -1,0 +1,50 @@
+{
+    "gridListData": {
+        "category" : "Cores",
+        "listItemsToShow" : [
+            {
+                "speakText": "preto",
+                "imageUrl": "preto.png"
+            },
+            {
+                "speakText": "marrom",
+                "imageUrl": "cor de café.png"
+            },
+            {
+                "speakText": "azul",
+                "imageUrl": "azul_1.png"
+            },
+            {
+                "speakText": "verde",
+                "imageUrl": "verde_1.png"
+            },
+            {
+                "speakText": "amarelo",
+                "imageUrl": "amarelo.png"
+            },
+            {
+                "speakText": "vermelho",
+                "imageUrl": "vermelho.png"
+            },
+            {
+                "speakText": "branco",
+                "imageUrl": "branco.png"
+            },
+            {
+                "speakText": "laranja",
+                "imageUrl": "laranja_1.png"
+            },
+            {
+                "speakText": "cinza",
+                "imageUrl": "cinza.png"
+            },
+            {
+                "speakText": "roxo",
+                "imageUrl": "roxa.png"
+            }
+        ]
+        }
+}
+
+
+        

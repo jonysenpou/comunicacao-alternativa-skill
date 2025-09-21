@@ -1,0 +1,138 @@
+{
+    "gridListData": {
+        "category" : "Alfabeto",
+        "listItemsToShow" : [
+            {
+                "speakText": "A",
+                "imageUrl": "letra_26.png"
+            },
+            {
+                "speakText": "B",
+                "imageUrl": "letra_27.png"
+            },
+            {
+                "speakText": "C",
+                "imageUrl": "letra_28.png"
+            },
+            {
+                "speakText": "D",
+                "imageUrl": "letra_29.png"
+            },
+            {
+                "speakText": "E",
+                "imageUrl": "letra_30.png"
+            },
+            {
+                "speakText": "F",
+                "imageUrl": "letra_31.png"
+            },
+            {
+                "speakText": "G",
+                "imageUrl": "letra_32.png"
+            },
+            {
+                "speakText": "H",
+                "imageUrl": "letra_33.png"
+            },
+            {
+                "speakText": "I",
+                "imageUrl": "letra_34.png"
+            },
+            {
+                "speakText": "J",
+                "imageUrl": "letra_35.png"
+            },
+            {
+                "speakText": "K",
+                "imageUrl": "letra_36.png"
+            },
+            {
+                "speakText": "L",
+                "imageUrl": "letra_37.png"
+            },
+            {
+                "speakText": "M",
+                "imageUrl": "letra_38.png"
+            },
+            {
+                "speakText": "N",
+                "imageUrl": "letra_39.png"
+            },
+            {
+                "speakText": "O",
+                "imageUrl": "letra_40.png"
+            },
+            {
+                "speakText": "P",
+                "imageUrl": "letra_41.png"
+            },
+            {
+                "speakText": "Q",
+                "imageUrl": "letra_42.png"
+            },
+            {
+                "speakText": "R",
+                "imageUrl": "letra_43.png"
+            },
+            {
+                "speakText": "S",
+                "imageUrl": "letra_44.png"
+            },
+            {
+                "speakText": "T",
+                "imageUrl": "letra_45.png"
+            },
+            {
+                "speakText": "U",
+                "imageUrl": "letra_46.png"
+            },
+            {
+                "speakText": "V",
+                "imageUrl": "letra_47.png"
+            },
+            {
+                "speakText": "W",
+                "imageUrl": "letra_48.png"
+            },
+            {
+                "speakText": "X",
+                "imageUrl": "letra_49.png"
+            },
+            {
+                "speakText": "Y",
+                "imageUrl": "letra_50.png"
+            },
+            {
+                "speakText": "Z",
+                "imageUrl": "letra_51.png"
+            },
+            {
+                "speakText": "asterisco",
+                "imageUrl": "asterisco.png"
+            },
+            {
+                "speakText": "vírgula",
+                "imageUrl": "vírgula.png"
+            },
+            {
+                "speakText": "aspas",
+                "imageUrl": "Aspas.png"
+            },
+            {
+                "speakText": "ponto",
+                "imageUrl": "ponto.png"
+            },
+            {
+                "speakText": "exclamação",
+                "imageUrl": "exclamação.png"
+            },
+            {
+                "speakText": "interrogação",
+                "imageUrl": "sinal de interrogação_1.png"
+            }
+        ]
+        }
+}
+
+
+        
